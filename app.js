@@ -98,9 +98,9 @@
     document.querySelector('#team-dialog').showModal();
   };
   const reviews=[
-    ['The whole team made me feel comfortable from my first visit. Every step was explained clearly, and I love my new smile.','Samantha R. · Patient'],
-    ['A thoughtful, calm experience. The consultation helped me understand my options and choose a treatment with confidence.','Michael T. · Patient'],
-    ['The care was gentle and incredibly personal. I felt listened to throughout my orthodontic treatment.','Amelia K. · Patient']
+    ['The whole team made me feel comfortable from my first visit. Every step was explained clearly, and I love my new smile.','Patient review'],
+    ['A thoughtful, calm experience. The consultation helped me understand my options and choose a treatment with confidence.','Patient review'],
+    ['The care was gentle and incredibly personal. I felt listened to throughout my orthodontic treatment.','Patient review']
   ];
   let review=0;
   function renderReview(){document.querySelector('#review-text').textContent=reviews[review][0];document.querySelector('#review-name').textContent=reviews[review][1];}
